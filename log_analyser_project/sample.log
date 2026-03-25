@@ -1,0 +1,12 @@
+2026-03-24 09:00:11 INFO Application started
+2026-03-24 09:01:02 INFO User login successful
+2026-03-24 09:02:18 WARNING Disk usage above 75%
+2026-03-24 09:03:40 ERROR Database connection timeout
+2026-03-24 09:04:01 INFO Retrying database connection
+2026-03-24 09:04:04 INFO Database connection restored
+2026-03-24 09:10:22 DEBUG Running scheduled cleanup task
+2026-03-24 09:14:08 WARNING API response slower than expected
+2026-03-24 09:20:55 ERROR Failed to write backup file
+2026-03-24 09:21:11 INFO Backup retry scheduled
+2026-03-24 09:30:03 DEBUG Health check completed
+2026-03-24 09:31:10 INFO Application running normally
